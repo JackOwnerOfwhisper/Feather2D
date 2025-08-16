@@ -1,0 +1,1 @@
+// This file is only needed to ensure the icon resource is linked into the executable.
